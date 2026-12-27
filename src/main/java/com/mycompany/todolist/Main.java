@@ -19,7 +19,7 @@ public class Main extends javax.swing.JFrame {
     public Main() {
         initComponents();
         lm = new DefaultListModel<>();
-        list1.setModel(lm);
+        list1.setModel(lm); 
         
         
     }
